@@ -1,0 +1,12 @@
+{
+  "name": "inovitech-workspace",
+  "private": true,
+  "description": "Run npm scripts from repo root; app lives in InnoviTech/",
+  "scripts": {
+    "dev": "npm run dev --prefix InnoviTech",
+    "build": "npm run build --prefix InnoviTech",
+    "preview": "npm run preview --prefix InnoviTech",
+    "lint": "npm run lint --prefix InnoviTech",
+    "install:app": "npm install --prefix InnoviTech"
+  }
+}
